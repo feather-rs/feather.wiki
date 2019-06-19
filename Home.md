@@ -1,0 +1,1 @@
+Feather is currently unusable and does basically nothing. If I don't abandon the project, it might have some functionality in the future.
