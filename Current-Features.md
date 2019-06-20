@@ -8,6 +8,7 @@ The following are features that may be added in the future if the project isn't 
 - [ ] Players can move
 - [ ] Players have a persistent inventory and can drop and pick up items
 - [ ] Players can break blocks
+- [ ] Chat
 - [ ] Server list icon
 - [ ] Crafting
 - [ ] Smelting
